@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Garden Amor Infinito | Transforme Sentimentos em Gestos Inesquecíveis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3, .serif-font {
+            font-family: 'Playfair Display', serif;
+        }
+        /* Custom styles for subtle animations and background */
+        .hero-pattern {
+            background-color: #fdfbf7;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d1c1d7' fill-opacity='0.15'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px #999;
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s ease;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+        .logo-img {
+            height: 50px;
+            width: auto;
+            border-radius: 8px; /* Cantos levemente arredondados caso a imagem não tenha fundo transparente */
+        }
+    </style>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        rose: {
+                            50: '#fff1f2',
+                            100: '#ffe4e6',
+                            500: '#f43f5e',
+                            600: '#e11d48',
+                            700: '#be123c',
+                            800: '#9f1239',
+                            900: '#881337',
+                        },
+                        sage: {
+                            50: '#f4f5f4',
+                            100: '#e3e7e4',
+                            500: '#879b8a',
+                            800: '#3f4f41',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-rose-50 text-gray-800 antialiased selection:bg-rose-200 selection:text-rose-900">
+
+    <header class="relative bg-white overflow-hidden shadow-sm">
+        <div class="max-w-7xl mx-auto">
+            <div class="relative z-10 pb-8 bg-white sm:pb-16 md:pb-20 lg:max-w-2xl lg:w-full lg:pb-28 xl:pb-32">
+                <svg class="hidden lg:block absolute right-0 inset-y-0 h-full w-48 text-white transform translate-x-1/2" fill="currentColor" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                    <polygon points="50,0 100,0 50,100 0,100" />
+                </svg>
+
+                <div class="pt-6 px-4 sm:px-6 lg:px-8">
+                    <nav class="relative flex items-center justify-between sm:h-10 lg:justify-start" aria-label="Global">
+                        <div class="flex items-center flex-grow flex-shrink-0 lg:flex-grow-0">
+                            <div class="flex items-center justify-between w-full md:w-auto">
+                                <a href="#" class="flex items-center gap-2">
+                                    <img src="logo.jpeg" alt="Logo Garden Amor Infinito" class="logo-img shadow-sm">
+                                </a>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+        <div class="lg:absolute lg:inset-y-0 lg:right-0 lg:w-1/2 bg-rose-50 h-64 sm:h-72 md:h-96 lg:h-full">
+            <img class="h-full w-full object-cover" src="buque rosas vermelhas.jpeg" alt="Lindo buquê de rosas vermelhas">
+        </div>
+    </header>
+
+    <section class="py-16 bg-white hero-pattern">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-base text-rose-600 font-semibold tracking-wide uppercase">Para Todos os Momentos</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl serif-font">
+                    Sua história merece ser celebrada
+                </p>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 mx-auto">
+                    Nossa equipe te ajuda a escolher a opção perfeita para a mensagem que você quer passar.
+                </p>
+            </div>
+
+            <div class="mt-16">
+                <div class="grid grid-cols-1 gap-8 md:grid-cols-3">
+                    
+                    <!-- Card 1: Rosas -->
+                    <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform transition duration-300 hover:scale-105">
+                        <div class="h-64 overflow-hidden relative">
+                            <img src="buque rosas vermelhas.jpeg" alt="Buquê de Rosas" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                            <h3 class="absolute bottom-4 left-4 text-white text-2xl font-bold serif-font">Para Surpreender</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-gray-600 text-lg">Cestas românticas e buquês de rosas deslumbrantes para emocionar e declarar seu amor a quem é especial.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Cesta Romântica/Urso -->
+                    <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform transition duration-300 hover:scale-105">
+                        <div class="h-64 overflow-hidden relative">
+                            <img src="cesta romantica.jpeg" alt="Urso e Presentes" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                            <h3 class="absolute bottom-4 left-4 text-white text-2xl font-bold serif-font">Para Presentear</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-gray-600 text-lg">Cestas variadas com pelúcias, chocolates e mimos cuidadosamente selecionados para arrancar sorrisos imediatos.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Girassóis -->
+                    <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform transition duration-300 hover:scale-105">
+                        <div class="h-64 overflow-hidden relative">
+                            <img src="buque girassol.jpeg" alt="Buquê de Girassóis" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                            <h3 class="absolute bottom-4 left-4 text-white text-2xl font-bold serif-font">Para Iluminar</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-gray-600 text-lg">Flores vibrantes como girassóis, orquídeas e plantas para dar vida, cor e energia à sua casa ou escritório.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-sage-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center mb-12">
+                <h2 class="text-base text-rose-300 font-semibold tracking-wide uppercase">Diferenciais</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight sm:text-4xl serif-font text-white">
+                    Cuidado e Delicadeza em Cada Pétala
+                </p>
+                <p class="mt-4 max-w-2xl text-xl text-sage-100 lg:mx-auto">
+                    Na Garden Amor Infinito, acreditamos que a sensibilidade transforma. Cuidamos de cada detalhe para que seu presente seja memorável.
+                </p>
+            </div>
+
+            <div class="mt-10">
+                <dl class="space-y-10 md:space-y-0 md:grid md:grid-cols-3 md:gap-x-8 md:gap-y-10">
+                    <div class="relative">
+                        <dt>
+                            <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-rose-500 text-white shadow-lg">
+                                <i data-lucide="heart-handshake" class="h-6 w-6"></i>
+                            </div>
+                            <p class="ml-16 text-xl leading-6 font-bold text-white serif-font">Atendimento Humano</p>
+                        </dt>
+                        <dd class="mt-2 ml-16 text-base text-sage-100">
+                            Nossa prioridade é entender você. Te ajudamos a escolher a flor ou o arranjo perfeito que traduza o sentimento exato que você deseja passar.
+                        </dd>
+                    </div>
+
+                    <div class="relative">
+                        <dt>
+                            <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-rose-500 text-white shadow-lg">
+                                <i data-lucide="calendar-clock" class="h-6 w-6"></i>
+                            </div>
+                            <p class="ml-16 text-xl leading-6 font-bold text-white serif-font">Pronta Entrega Todo Dia</p>
+                        </dt>
+                        <dd class="mt-2 ml-16 text-base text-sage-100">
+                            O amor não tem dia marcado. Estamos abertos e com produtos a pronta entrega de Segunda a Domingo para te salvar nos momentos mais especiais.
+                        </dd>
+                    </div>
+
+                    <div class="relative">
+                        <dt>
+                            <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-rose-500 text-white shadow-lg">
+                                <i data-lucide="sparkles" class="h-6 w-6"></i>
+                            </div>
+                            <p class="ml-16 text-xl leading-6 font-bold text-white serif-font">Qualidade Memorável</p>
+                        </dt>
+                        <dd class="mt-2 ml-16 text-base text-sage-100">
+                            Selecionamos diariamente flores frescas e plantas saudáveis. Nossas embalagens e arranjos são feitos para gerar o efeito "UAU" e durar mais.
+                        </dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-rose-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <div class="flex justify-center mb-4">
+                     <i data-lucide="star" class="h-8 w-8 fill-current text-yellow-500"></i>
+                     <i data-lucide="star" class="h-8 w-8 fill-current text-yellow-500"></i>
+                     <i data-lucide="star" class="h-8 w-8 fill-current text-yellow-500"></i>
+                     <i data-lucide="star" class="h-8 w-8 fill-current text-yellow-500"></i>
+                     <i data-lucide="star" class="h-8 w-8 fill-current text-yellow-500"></i>
+                </div>
+                <h2 class="text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl serif-font">
+                    O que dizem sobre nós?
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 mx-auto">
+                    Junte-se a mais de 400 clientes que avaliaram a Garden Amor Infinito com nota máxima (5.0) no Google.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-md border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <div class="h-10 w-10 rounded-full bg-rose-200 flex items-center justify-center text-rose-700 font-bold text-lg">M</div>
+                        <div class="ml-3">
+                            <p class="text-sm font-medium text-gray-900">Marcelo S.</p>
+                            <div class="flex text-yellow-400">
+                                <i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"Atendimento impecável! Precisava de um buquê de última hora num domingo para minha esposa e eles me salvaram. Flores lindas e muito frescas."</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-md border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <div class="h-10 w-10 rounded-full bg-sage-200 flex items-center justify-center text-sage-800 font-bold text-lg">C</div>
+                        <div class="ml-3">
+                            <p class="text-sm font-medium text-gray-900">Camila T.</p>
+                            <div class="flex text-yellow-400">
+                                <i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"Comprei orquídeas para decorar meu consultório. O capricho na embalagem e o carinho da equipe na hora de me ajudar a escolher foram incríveis. Recomendo muito!"</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-md border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <div class="h-10 w-10 rounded-full bg-rose-200 flex items-center justify-center text-rose-700 font-bold text-lg">R</div>
+                        <div class="ml-3">
+                            <p class="text-sm font-medium text-gray-900">Rafael O.</p>
+                            <div class="flex text-yellow-400">
+                                <i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"A cesta romântica superou todas as expectativas. Cuidado em cada detalhe, desde os chocolates até as rosas. A entrega foi pontual. Ganharam um cliente fiel."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-extrabold text-gray-900 text-center mb-8 serif-font">Dúvidas Frequentes</h2>
+            
+            <div class="space-y-6">
+                <!-- FAQ Item 1 -->
+                <div class="border-b border-gray-200 pb-4">
+                    <button class="w-full text-left flex justify-between items-center focus:outline-none" onclick="toggleFaq('faq1')">
+                        <span class="font-medium text-lg text-gray-900">Vocês entregam aos domingos?</span>
+                        <i data-lucide="chevron-down" id="icon-faq1" class="h-5 w-5 text-gray-500 transition-transform duration-200"></i>
+                    </button>
+                    <div id="faq1" class="mt-2 text-gray-600 hidden">
+                        <p>Sim! O amor não tem dia marcado. Estamos abertos e realizamos entregas todos os dias, de Segunda a Domingo.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="border-b border-gray-200 pb-4">
+                    <button class="w-full text-left flex justify-between items-center focus:outline-none" onclick="toggleFaq('faq2')">
+                        <span class="font-medium text-lg text-gray-900">Posso encomendar um buquê personalizado?</span>
+                        <i data-lucide="chevron-down" id="icon-faq2" class="h-5 w-5 text-gray-500 transition-transform duration-200"></i>
+                    </button>
+                    <div id="faq2" class="mt-2 text-gray-600 hidden">
+                        <p>Com certeza. Além dos nossos arranjos a pronta entrega, montamos buquês e cestas sob encomenda, feitos sob medida para contar a sua história.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="border-b border-gray-200 pb-4">
+                    <button class="w-full text-left flex justify-between items-center focus:outline-none" onclick="toggleFaq('faq3')">
+                        <span class="font-medium text-lg text-gray-900">Onde fica a loja física?</span>
+                        <i data-lucide="chevron-down" id="icon-faq3" class="h-5 w-5 text-gray-500 transition-transform duration-200"></i>
+                    </button>
+                    <div id="faq3" class="mt-2 text-gray-600 hidden">
+                        <p class="mb-4">Temos uma ampla variedade de flores, plantas e arranjos a pronta entrega em nossa loja física. Venha nos visitar!</p>
+                        <img src="loja fisica.jpeg" alt="Fachada de Floricultura" class="w-full md:w-1/2 rounded-lg shadow-md mx-auto">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="bg-rose-600 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-extrabold text-white sm:text-4xl serif-font mb-4">
+                Pronto para criar um momento inesquecível?
+            </h2>
+            <p class="text-xl text-rose-100 mb-8 max-w-2xl mx-auto">
+                Nossa equipe apaixonada está pronta para te atender. É rápido, fácil e seu gesto será lembrado para sempre.
+            </p>
+            <a href="https://wa.me/5541999526069" target="_blank" class="inline-flex items-center px-8 py-4 border border-transparent text-lg font-bold rounded-full text-rose-600 bg-white hover:bg-rose-50 shadow-lg transform transition duration-300 hover:scale-105 animate-pulse">
+                <i data-lucide="message-circle" class="mr-2 h-6 w-6"></i>
+                Fazer meu Pedido Agora
+            </a>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <i data-lucide="flower-2" class="h-6 w-6 text-rose-500"></i>
+                        <span class="font-bold text-xl tracking-tight text-white">Floricultura Garden Amor Infinito</span>
+                    </div>
+                    <p class="text-gray-400 flex items-center mb-2">
+                        <i data-lucide="map-pin" class="h-5 w-5 mr-2 text-rose-500"></i>
+                        R. Ladislau Luka, 76 - Cidade Industrial, Curitiba - PR
+                    </p>
+                    <p class="text-gray-400 flex items-center">
+                        <i data-lucide="phone" class="h-5 w-5 mr-2 text-rose-500"></i>
+                        (41) 99952-6069
+                    </p>
+                </div>
+                <div class="md:text-right">
+                    <p class="text-gray-400 mb-2">Segunda a Sexta: 09:30 às 18:00</p>
+                    <p class="text-gray-400 mb-2">Sábado: 09:00 às 17:00</p>
+                    <p class="text-gray-400 mb-4">Domingo: 09:00 às 12:30</p>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-gray-800 text-center text-gray-500 text-sm">
+                &copy; 2026 Floricultura Garden Amor Infinito. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5541999526069" target="_blank" class="whatsapp-float flex items-center justify-center shadow-2xl" aria-label="Falar no WhatsApp">
+        <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="text-white"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+    </a>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Simple FAQ Toggle Function
+        function toggleFaq(id) {
+            const content = document.getElementById(id);
+            const icon = document.getElementById('icon-' + id);
+            
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.classList.add('rotate-180');
+            } else {
+                content.classList.add('hidden');
+                icon.classList.remove('rotate-180');
+            }
+        }
+    </script>
+</body>
+</html>
